@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="http://cdn.tailwindcss.com"></script>
+    <script src="index.js" defer></script>
+</head>
+
+<body class="flex justify-center items-center min-h-screen p-6 sm:p-0">
+
+   <div class="bg-[#2b3442] text-white p-6 rounded-lg w-full max-w-sm shadow-lg">
+
+    <h1 class="mb-4 font-bold text-2xl">Give me your Information</h1>
+
+    <form class="text-white flex flex-col " id="form">
+        <label for="name">Name:</label> <br>
+        <input id="name" type="text" placeholder="Enter your name" required class="p-2 rounded-md bg-[#1c2533] text-white"> <br>
+
+        <label for="email">Email:</label> <br>
+        <input id="email" type="email" placeholder="Enter your email" required class="p-2 rounded-md bg-[#1c2533] text-white"> <br>
+
+        <button type="submit" class="p-4 bg-blue-400 rounded-md hover:bg-blue-600 transition-all">Submit</button>
+
+    </form>
+   </div>
+
+</body>
+</html>
